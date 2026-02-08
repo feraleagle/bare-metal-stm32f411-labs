@@ -37,6 +37,7 @@ This is not production firmware — it is a **silicon exploration lab**.
 - [04 - USART Based Data Transmission](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/04%20-%20USART%20Based%20Data%20Transmission)
 - [05 - DMA Based USART Circular Buffered Reply](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/05%20-%20DMA%20Based%20USART%20Circular%20Buffered%20Reply)
 - [06 - I2C Based Commuincation](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/06%20-%20I2C%20Based%20Commuincation)
+- [07 - SPI Based MISO Implementation](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/07%20-%20SPI%20Based%20MISO%20Implementation)
 
 ---
 
