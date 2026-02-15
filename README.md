@@ -41,7 +41,7 @@ This is not production firmware — it is a **silicon exploration lab**.
 - [08 - RCC HSE 100MHz Configuration](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/08%20-%20RCC%20HSE%20100MHz%20Configuration)
 - [09 - I2C Driver Read-Write Polling Based](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/09%20-%20I2C%20Driver%20%5BRead-Write%5D%20Polling%20Based)
 - [10 - VL53L0X Driver I2C](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/10%20-%20VL53L0X%20Driver%20%5BI2C%5D)
----
+- [11 - Non Blocking Interrupt Driven USART Driver](https://github.com/feraleagle/bare-metal-stm32f411-labs/tree/main/11%20-%20Non%20Blocking%20Interrupt%20Driven%20USART%20Driver)
 
 ### 📁 Project Directories
 
